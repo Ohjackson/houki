@@ -33,7 +33,7 @@ Every module starts in **preview** mode: Houki only shows its plan until you cha
 ## Install (build from source)
 
 ```bash
-git clone https://github.com/<you>/houki.git
+git clone https://github.com/Ohjackson/houki.git
 cd houki
 
 # Command-line tool

@@ -33,7 +33,7 @@
 ## 설치 (소스 빌드)
 
 ```bash
-git clone https://github.com/<you>/houki.git
+git clone https://github.com/Ohjackson/houki.git
 cd houki
 
 # 명령줄 도구

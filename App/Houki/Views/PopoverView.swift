@@ -11,6 +11,7 @@ struct PopoverView: View {
             ScrollView {
                 VStack(alignment: .leading, spacing: 12) {
                     if model.config.projectRoots.isEmpty { onboarding }
+                    LocalAPISection(monitor: model.localAPI)
                     DiskSection(plan: model.plans[ModuleID.disk])
                     ForEach(model.cleanupModules, id: \.self) { module in
                         ModuleCard(module: module)
@@ -46,6 +47,7 @@ struct PopoverView: View {
                 ProgressView().controlSize(.small)
             } else {
                 Button {
+                    Task { await model.localAPI.check() }
                     Task { await model.refresh() }
                 } label: {
                     Image(systemName: "arrow.clockwise")
@@ -79,6 +81,59 @@ struct PopoverView: View {
         .buttonStyle(.borderless)
         .padding(.horizontal, 12)
         .padding(.vertical, 8)
+    }
+}
+
+struct LocalAPISection: View {
+    let monitor: LocalAPIMonitor
+
+    var body: some View {
+        HStack(spacing: 6) {
+            Image(systemName: "network")
+                .foregroundStyle(.secondary)
+            Text("Local API").font(.subheadline.bold())
+            Text(verbatim: monitor.address)
+                .font(.caption)
+                .foregroundStyle(.secondary)
+                .monospacedDigit()
+            Spacer()
+            if monitor.isChecking {
+                ProgressView().controlSize(.mini)
+            }
+            Circle()
+                .fill(color)
+                .frame(width: 8, height: 8)
+            Text(title)
+                .font(.caption.bold())
+                .foregroundStyle(color)
+        }
+        .cardStyle()
+        .help(help)
+    }
+
+    private var title: LocalizedStringKey {
+        switch monitor.status {
+        case .unknown: "Checking…"
+        case .running: "On"
+        case .stopped: "Off"
+        case .otherService: "Port in use"
+        }
+    }
+
+    private var color: Color {
+        switch monitor.status {
+        case .unknown: .secondary
+        case .running: .green
+        case .stopped: .secondary
+        case .otherService: .orange
+        }
+    }
+
+    private var help: LocalizedStringKey {
+        switch monitor.status {
+        case .otherService: "Another app is answering on this port. Change the port in Settings."
+        default: "Whether the local browser API is answering on this port."
+        }
     }
 }
 

@@ -11,6 +11,7 @@ final class AppModel {
     static let shared = AppModel()
 
     let houki = Houki()
+    let localAPI = LocalAPIMonitor()
     private(set) var config = HoukiConfig()
     private(set) var plans: [String: ModulePlan] = [:]
     private(set) var history: [HistoryEntry] = []
@@ -60,6 +61,7 @@ final class AppModel {
 
     /// Called when the popover opens so it never shows a day-old plan.
     func refreshIfStale() {
+        Task { await localAPI.check() }
         if let lastRefresh, Date().timeIntervalSince(lastRefresh) < Self.popoverRecheckInterval { return }
         Task { await refresh() }
     }

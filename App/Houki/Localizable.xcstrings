@@ -212,6 +212,22 @@
         }
       }
     },
+    "Another app is answering on this port. Change the port in Settings.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "別のアプリがこのポートで応答しています。設定でポートを変更してください。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "다른 앱이 이 포트에서 응답하고 있습니다. 설정에서 포트를 바꾸세요."
+          }
+        }
+      }
+    },
     "Auto": {
       "localizations": {
         "ja": {
@@ -272,6 +288,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "%@ 전 검사"
+          }
+        }
+      }
+    },
+    "Checking…": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "確認中…"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "확인 중…"
           }
         }
       }
@@ -727,6 +759,22 @@
         }
       }
     },
+    "Local API": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ローカル API"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "로컬 API"
+          }
+        }
+      }
+    },
     "Low disk space": {
       "localizations": {
         "ja": {
@@ -919,6 +967,22 @@
         }
       }
     },
+    "On": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "オン"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "켜짐"
+          }
+        }
+      }
+    },
     "Only show what would be removed.": {
       "localizations": {
         "ja": {
@@ -931,6 +995,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "지울 항목을 보여 주기만 합니다."
+          }
+        }
+      }
+    },
+    "Port in use": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ポート使用中"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "포트 사용 중"
           }
         }
       }
@@ -1443,6 +1523,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "여유 공간 %lld GB 미만이면 경고"
+          }
+        }
+      }
+    },
+    "Whether the local browser API is answering on this port.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ローカルブラウザ API がこのポートで応答しているかを示します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "로컬 브라우저 API가 이 포트에서 응답하는지 보여 줍니다."
           }
         }
       }

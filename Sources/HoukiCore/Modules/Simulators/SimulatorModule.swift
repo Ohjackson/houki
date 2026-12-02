@@ -46,7 +46,7 @@ public struct SimulatorModule: CleanupModule {
 
     func planner(_ context: HoukiContext) throws -> SimulatorPlanner {
         let snapshot = try context.simctl()
-        let processes = try context.processes()
+        let commands = try context.runningCommands()
         var lastUsed: [String: Date] = [:]
         let iso = ISO8601DateFormatter()
         for device in snapshot.devices {
@@ -60,7 +60,7 @@ public struct SimulatorModule: CleanupModule {
             snapshot: snapshot,
             settings: context.config.modules.simulators,
             exclusions: context.config.exclusions,
-            xcodebuildRunning: processes.isXcodebuildRunning,
+            xcodebuildRunning: commands.contains("xcodebuild"),
             now: context.now,
             lastUsed: lastUsed
         )

@@ -27,6 +27,7 @@ public final class HoukiContext: @unchecked Sendable {
 
     private let lock = NSLock()
     private var cachedProcesses: ProcessSnapshot?
+    private var cachedCommandNames: Set<String>?
     private var cachedSimctl: SimctlSnapshot?
 
     public init(
@@ -48,13 +49,26 @@ public final class HoukiContext: @unchecked Sendable {
     public var now: Date { clock() }
 
     /// Running processes and the folders they use (one `lsof` + one `ps` per run).
+    /// `lsof` is only run when a module needs to know which folders are in use.
     public func processes() throws -> ProcessSnapshot {
         lock.lock()
         defer { lock.unlock() }
         if let cachedProcesses { return cachedProcesses }
-        let snapshot = try ProcessSnapshot.load(runner: runner)
+        let names = try cachedCommandNames ?? ProcessSnapshot.loadCommandNames(runner: runner)
+        cachedCommandNames = names
+        let snapshot = try ProcessSnapshot.load(runner: runner, commandNames: names)
         cachedProcesses = snapshot
         return snapshot
+    }
+
+    /// Executable names of running processes (one `ps` per run), without the slower `lsof`.
+    public func runningCommands() throws -> Set<String> {
+        lock.lock()
+        defer { lock.unlock() }
+        if let cachedCommandNames { return cachedCommandNames }
+        let names = try cachedProcesses?.commandNames ?? ProcessSnapshot.loadCommandNames(runner: runner)
+        cachedCommandNames = names
+        return names
     }
 
     /// Simulator devices, runtimes and device types.
@@ -71,6 +85,7 @@ public final class HoukiContext: @unchecked Sendable {
     public func invalidate() {
         lock.lock()
         cachedProcesses = nil
+        cachedCommandNames = nil
         cachedSimctl = nil
         lock.unlock()
     }

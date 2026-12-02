@@ -20,11 +20,20 @@ public struct ProcessSnapshot: Sendable, Equatable {
     }
 
     public static func load(runner: CommandRunner) throws -> ProcessSnapshot {
-        let ps = try runner.run(["ps", "-axo", "comm="], timeout: 30)
+        try load(runner: runner, commandNames: loadCommandNames(runner: runner))
+    }
+
+    /// Adds the folders in use (`lsof`) to command names already read with `ps`.
+    static func load(runner: CommandRunner, commandNames: Set<String>) throws -> ProcessSnapshot {
         // One system-wide `lsof` (about a second) instead of `lsof +D` per folder (minutes on big trees).
         // `lsof` exits 1 when some processes cannot be inspected; the output is still usable.
         let lsof = try runner.run(["lsof", "-n", "-P", "-F", "n"], timeout: 60)
-        return ProcessSnapshot(commandNames: parsePs(ps.stdout), usedPaths: parseLsof(lsof.stdout))
+        return ProcessSnapshot(commandNames: commandNames, usedPaths: parseLsof(lsof.stdout))
+    }
+
+    /// Executable names only (`ps`), which is enough to tell whether xcodebuild is running.
+    static func loadCommandNames(runner: CommandRunner) throws -> Set<String> {
+        parsePs(try runner.run(["ps", "-axo", "comm="], timeout: 30).stdout)
     }
 
     static func parsePs(_ output: String) -> Set<String> {

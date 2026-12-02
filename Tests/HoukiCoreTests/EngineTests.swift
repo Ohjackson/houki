@@ -52,6 +52,14 @@ struct EngineTests {
         #expect(config.modules.simulators.keepers.count == 3)
     }
 
+    @Test("Planning simulators checks running commands with ps but does not run lsof")
+    func simulatorPlanSkipsLsof() throws {
+        let (houki, runner) = try engine(mode: nil)
+        _ = try houki.plan()
+        #expect(runner.commandLines.contains { $0.hasPrefix("ps ") })
+        #expect(!runner.commandLines.contains { $0.hasPrefix("lsof") })
+    }
+
     @Test("Preview mode refuses to apply and runs nothing")
     func previewRefusesApply() throws {
         let (houki, runner) = try engine(mode: nil)

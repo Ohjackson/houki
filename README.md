@@ -56,7 +56,7 @@ On first launch, choose your project folders in the popover or in **Settings →
 - **Icon**: a broom. A dot means there is something to clean; red means the disk is almost full.
 - **Popover**: free-space bar, a card per module with **Preview** (the items and the reason for each) and **Clean**, the kept simulators and their runtimes, and recent activity.
 - **Settings**: turn modules on or off, choose each module's mode, set the day thresholds, add or remove project folders, edit the do-not-delete lists, launch at login.
-- **Schedule**: checks at launch and every hour, and right away when the installed simulator runtimes change.
+- **Schedule**: a full check at launch, once a day and whenever you open the popover. Free disk space is checked every hour because it is cheap and can drop quickly.
 - **Notifications**: a new plan sends a notification such as “iOS 27.3 installed → clean 3 old simulators and 8 GB runtime”. In `confirm` mode the notification has a **Clean** button. In `auto` mode you are only told what was cleaned.
 
 ## Command line

@@ -23,10 +23,13 @@ final class AppModel {
     var expanded: Set<String> = []
 
     @ObservationIgnored private var hourlyTimer: Timer?
-    @ObservationIgnored private var runtimeTimer: Timer?
-    @ObservationIgnored private var knownRuntimes: Set<String>?
     @ObservationIgnored private var pendingRefresh: Task<Void, Never>?
     @ObservationIgnored private var sizeSnapshotRunning = false
+
+    /// Full checks (simulators, worktrees, disk) run at launch, once a day and when the popover opens.
+    /// Only the cheap disk check runs every hour, so a nearly full disk is still caught quickly.
+    private static let fullCheckInterval: TimeInterval = 24 * 3600
+    private static let popoverRecheckInterval: TimeInterval = 60
     @ObservationIgnored let notifier = Notifier()
 
     private init() {
@@ -41,15 +44,32 @@ final class AppModel {
 
     // MARK: Schedule
 
-    /// Scan at launch, then every hour, and right away when the installed runtimes change.
     private func start() {
         Task { await refresh() }
         hourlyTimer = Timer.scheduledTimer(withTimeInterval: 3600, repeats: true) { _ in
-            Task { @MainActor in await AppModel.shared.refresh() }
+            Task { @MainActor in await AppModel.shared.hourlyCheck() }
         }
-        runtimeTimer = Timer.scheduledTimer(withTimeInterval: 300, repeats: true) { _ in
-            Task { @MainActor in await AppModel.shared.checkRuntimes() }
+    }
+
+    private func hourlyCheck() async {
+        if let lastRefresh, Date().timeIntervalSince(lastRefresh) < Self.fullCheckInterval {
+            await refreshDisk()
+        } else {
+            await refresh()
         }
+    }
+
+    /// Called when the popover opens so it never shows a day-old plan.
+    func refreshIfStale() {
+        if let lastRefresh, Date().timeIntervalSince(lastRefresh) < Self.popoverRecheckInterval { return }
+        Task { await refresh() }
+    }
+
+    private func refreshDisk() async {
+        guard !isRefreshing, config.modules.disk.enabled else { return }
+        reloadConfig()
+        await refreshModule(ModuleID.disk)
+        notifyAboutPlans()
     }
 
     func refresh() async {
@@ -70,7 +90,6 @@ final class AppModel {
         notifyAboutPlans()
         reloadHistory()
         takeSizeSnapshotIfDue()
-        if knownRuntimes == nil { await checkRuntimes() }
     }
 
     func scheduleRefresh() {
@@ -87,24 +106,6 @@ final class AppModel {
         let task = Task.detached(priority: .utility) { try houki.plan(module: module).first }
         if let plan = try? await task.value {
             plans[module] = plan
-        }
-    }
-
-    private func checkRuntimes() async {
-        let runner = houki.runner
-        let ids: Set<String>? = await Task.detached(priority: .utility) {
-            struct List: Decodable {
-                struct Runtime: Decodable { var identifier: String }
-                var runtimes: [Runtime]
-            }
-            guard let json = try? runner.output(["xcrun", "simctl", "list", "runtimes", "-j"]),
-                  let list = try? JSONDecoder().decode(List.self, from: Data(json.utf8)) else { return nil }
-            return Set(list.runtimes.map(\.identifier))
-        }.value
-        guard let ids else { return }
-        defer { knownRuntimes = ids }
-        if let known = knownRuntimes, known != ids {
-            await refresh()
         }
     }
 

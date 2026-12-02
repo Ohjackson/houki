@@ -1,0 +1,925 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "%@ free of %@": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%2$@ 중 %1$@ 남음"
+          }
+        }
+      }
+    },
+    "%@ runtime": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "런타임 %@"
+          }
+        }
+      }
+    },
+    "%@ — %@": {
+      "shouldTranslate": false
+    },
+    "%@ → clean %@": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ → %@ 정리"
+          }
+        }
+      }
+    },
+    "%lld failed": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld개 실패"
+          }
+        }
+      }
+    },
+    "%lld items": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld개 항목"
+          }
+        }
+      }
+    },
+    "%lld merged worktrees (%@)": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "병합된 작업 폴더 %lld개(%@)"
+          }
+        }
+      }
+    },
+    "%lld need review (uncommitted changes)": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld개 확인 필요(커밋하지 않은 변경)"
+          }
+        }
+      }
+    },
+    "%lld old simulators": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "예전 시뮬레이터 %lld대"
+          }
+        }
+      }
+    },
+    "%lld skipped": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld개 건너뜀"
+          }
+        }
+      }
+    },
+    "+%@": {
+      "shouldTranslate": false
+    },
+    "Action": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "동작"
+          }
+        }
+      }
+    },
+    "Add": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "추가"
+          }
+        }
+      }
+    },
+    "Add Folder…": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "폴더 추가…"
+          }
+        }
+      }
+    },
+    "Add Simulator": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "시뮬레이터 추가"
+          }
+        }
+      }
+    },
+    "Auto": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "자동"
+          }
+        }
+      }
+    },
+    "Base branches": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "기준 브랜치"
+          }
+        }
+      }
+    },
+    "Check now": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "지금 검사"
+          }
+        }
+      }
+    },
+    "Checked %@ ago": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 전 검사"
+          }
+        }
+      }
+    },
+    "Choose folders that contain your git repositories.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "git 저장소가 들어 있는 폴더를 고르세요."
+          }
+        }
+      }
+    },
+    "Choose your project folders": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "프로젝트 폴더를 고르세요"
+          }
+        }
+      }
+    },
+    "Clean": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "정리"
+          }
+        }
+      }
+    },
+    "Cleaned %lld items, freed %@": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld개 정리, %@ 확보"
+          }
+        }
+      }
+    },
+    "Config file": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "설정 파일"
+          }
+        }
+      }
+    },
+    "Confirm": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "확인 후"
+          }
+        }
+      }
+    },
+    "Critical below %lld GB free": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "여유 공간 %lld GB 미만이면 위험"
+          }
+        }
+      }
+    },
+    "Disk": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "디스크"
+          }
+        }
+      }
+    },
+    "Disk almost full": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "디스크가 거의 찼습니다"
+          }
+        }
+      }
+    },
+    "Disk almost full: %@ free": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "디스크가 거의 찼습니다: %@ 남음"
+          }
+        }
+      }
+    },
+    "Do Not Delete": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "지우지 않을 항목"
+          }
+        }
+      }
+    },
+    "Enabled": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "켜기"
+          }
+        }
+      }
+    },
+    "Existing simulators to keep instead of creating new ones": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "새로 만들지 않고 남길 기존 시뮬레이터"
+          }
+        }
+      }
+    },
+    "Failed: %@": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "실패: %@"
+          }
+        }
+      }
+    },
+    "Folders never removed": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "지우지 않을 폴더"
+          }
+        }
+      }
+    },
+    "Freed": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "확보"
+          }
+        }
+      }
+    },
+    "General": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "일반"
+          }
+        }
+      }
+    },
+    "Grew most in the last 24 hours": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "최근 24시간 동안 가장 많이 늘어난 곳"
+          }
+        }
+      }
+    },
+    "Hide": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "접기"
+          }
+        }
+      }
+    },
+    "Houki": {
+      "shouldTranslate": false
+    },
+    "Houki History": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Houki 기록"
+          }
+        }
+      }
+    },
+    "Houki Settings": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Houki 설정"
+          }
+        }
+      }
+    },
+    "Houki looks for git worktrees in the folders you choose. Nothing is removed until you change a module's mode.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Houki는 고른 폴더 안에서 git 작업 폴더를 찾습니다. 모듈 모드를 바꾸기 전에는 아무것도 지우지 않습니다."
+          }
+        }
+      }
+    },
+    "Item": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "항목"
+          }
+        }
+      }
+    },
+    "Kept (%lld)": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "남김 (%lld)"
+          }
+        }
+      }
+    },
+    "Kept simulator name prefix": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "남기는 시뮬레이터 이름 접두어"
+          }
+        }
+      }
+    },
+    "Kept simulators": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "남기는 시뮬레이터"
+          }
+        }
+      }
+    },
+    "Launch at login": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "로그인 시 실행"
+          }
+        }
+      }
+    },
+    "Low disk space": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "디스크 여유 공간 부족"
+          }
+        }
+      }
+    },
+    "Low disk space: %@ free": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "디스크 여유 공간 부족: %@ 남음"
+          }
+        }
+      }
+    },
+    "Mode": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "모드"
+          }
+        }
+      }
+    },
+    "Module": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "모듈"
+          }
+        }
+      }
+    },
+    "Modules": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "모듈"
+          }
+        }
+      }
+    },
+    "No folders yet. Worktrees are found in git repositories inside these folders (up to two levels deep).": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "아직 폴더가 없습니다. 이 폴더 안(2단계 깊이까지)의 git 저장소에서 작업 폴더를 찾습니다."
+          }
+        }
+      }
+    },
+    "No runtime": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "런타임 없음"
+          }
+        }
+      }
+    },
+    "Not checked yet.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "아직 검사하지 않았습니다."
+          }
+        }
+      }
+    },
+    "Nothing cleaned yet.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "아직 정리한 항목이 없습니다."
+          }
+        }
+      }
+    },
+    "Nothing to clean.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "정리할 항목이 없습니다."
+          }
+        }
+      }
+    },
+    "OK": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "완료"
+          }
+        }
+      }
+    },
+    "Off": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "꺼짐"
+          }
+        }
+      }
+    },
+    "Only show what would be removed.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "지울 항목을 보여 주기만 합니다."
+          }
+        }
+      }
+    },
+    "Preview": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "미리보기"
+          }
+        }
+      }
+    },
+    "Preview mode: change the mode in Settings to allow cleaning.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "미리보기 모드입니다. 정리하려면 설정에서 모드를 바꾸세요."
+          }
+        }
+      }
+    },
+    "Preview mode: nothing is removed. Change the mode in Settings to clean.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "미리보기 모드: 아무것도 지우지 않습니다. 정리하려면 설정에서 모드를 바꾸세요."
+          }
+        }
+      }
+    },
+    "Project folders": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "프로젝트 폴더"
+          }
+        }
+      }
+    },
+    "Quit Houki": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Houki 종료"
+          }
+        }
+      }
+    },
+    "Ready": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "준비됨"
+          }
+        }
+      }
+    },
+    "Ready to clean %@": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "정리 대기: %@"
+          }
+        }
+      }
+    },
+    "Recent activity": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "최근 기록"
+          }
+        }
+      }
+    },
+    "Related simulator: %@": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "관련 시뮬레이터: %@"
+          }
+        }
+      }
+    },
+    "Remove": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "삭제"
+          }
+        }
+      }
+    },
+    "Remove after %lld days without changes": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "변경 없이 %lld일 지나면 지우기"
+          }
+        }
+      }
+    },
+    "Remove automatically on each check.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "검사할 때마다 자동으로 지웁니다."
+          }
+        }
+      }
+    },
+    "Remove older runtimes": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "예전 런타임 지우기"
+          }
+        }
+      }
+    },
+    "Remove temporary simulators after %lld days unused": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "임시 시뮬레이터를 %lld일 쓰지 않으면 지우기"
+          }
+        }
+      }
+    },
+    "Remove unavailable simulators": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "쓸 수 없는 시뮬레이터 지우기"
+          }
+        }
+      }
+    },
+    "Remove when you press Clean.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "정리 버튼을 누르면 지웁니다."
+          }
+        }
+      }
+    },
+    "Result": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "결과"
+          }
+        }
+      }
+    },
+    "Runtimes never removed": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "지우지 않을 런타임"
+          }
+        }
+      }
+    },
+    "Settings…": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "설정…"
+          }
+        }
+      }
+    },
+    "Show All": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "전체 보기"
+          }
+        }
+      }
+    },
+    "Show in Finder": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Finder에서 보기"
+          }
+        }
+      }
+    },
+    "Simulators": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "시뮬레이터"
+          }
+        }
+      }
+    },
+    "Simulators never removed": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "지우지 않을 시뮬레이터"
+          }
+        }
+      }
+    },
+    "Skipped: %@": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "건너뜀: %@"
+          }
+        }
+      }
+    },
+    "Time": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "시각"
+          }
+        }
+      }
+    },
+    "Turned off in Settings.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "설정에서 꺼져 있습니다."
+          }
+        }
+      }
+    },
+    "Uncommitted worktrees are only shown for review and are never removed.": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "커밋하지 않은 변경이 있는 작업 폴더는 확인 필요로만 보여 주고 지우지 않습니다."
+          }
+        }
+      }
+    },
+    "Use Existing Simulator": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "기존 시뮬레이터 사용"
+          }
+        }
+      }
+    },
+    "Warn below %lld GB free": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "여유 공간 %lld GB 미만이면 경고"
+          }
+        }
+      }
+    },
+    "Will be created": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "만들 예정"
+          }
+        }
+      }
+    },
+    "Worktrees": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "작업 폴더"
+          }
+        }
+      }
+    },
+    "e.g. iOS 27.2": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "예: iOS 27.2"
+          }
+        }
+      }
+    },
+    "unavailable simulators": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "쓸 수 없는 시뮬레이터"
+          }
+        }
+      }
+    },
+    "· %lld items · %@": {
+      "localizations": {
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "· %lld개 · %@"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

@@ -663,6 +663,22 @@
         }
       }
     },
+    "Houki shows in the menu bar whether the local browser API is answering at 127.0.0.1 on this port.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "メニューバーに、ローカルブラウザ API が 127.0.0.1 のこのポートで応答しているかを表示します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "메뉴 막대에서 로컬 브라우저 API가 127.0.0.1의 이 포트에서 응답하는지 보여 줍니다."
+          }
+        }
+      }
+    },
     "Item": {
       "localizations": {
         "ja": {
@@ -995,6 +1011,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "지울 항목을 보여 주기만 합니다."
+          }
+        }
+      }
+    },
+    "Port": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ポート"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "포트"
           }
         }
       }

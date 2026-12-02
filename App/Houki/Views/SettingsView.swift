@@ -75,6 +75,16 @@ struct GeneralSettings: View {
                 Text("Project folders")
             }
             Section {
+                TextField("Port", value: Binding(get: { model.localAPI.port },
+                                                 set: { model.localAPI.setPort($0) }),
+                          format: .number.grouping(.never))
+                Text("Houki shows in the menu bar whether the local browser API is answering at 127.0.0.1 on this port.")
+                    .font(.caption)
+                    .foregroundStyle(.secondary)
+            } header: {
+                Text("Local API")
+            }
+            Section {
                 LabeledContent("Config file") {
                     Text(model.houki.paths.config.path).textSelection(.enabled).font(.caption)
                 }

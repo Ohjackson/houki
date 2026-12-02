@@ -18,6 +18,17 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
     func applicationDidFinishLaunching(_ notification: Notification) {
         NSApp.setActivationPolicy(.accessory)
         statusController = StatusItemController(model: AppModel.shared)
+        // The menu bar icon can be hidden when the menu bar is full, so show the settings
+        // window until a project folder is set up.
+        if AppModel.shared.config.projectRoots.isEmpty {
+            Windows.show(WindowID.settings)
+        }
+    }
+
+    /// Opening the app again while it is running (Finder, Spotlight, `open`) shows the settings window.
+    func applicationShouldHandleReopen(_ sender: NSApplication, hasVisibleWindows flag: Bool) -> Bool {
+        Windows.show(WindowID.settings)
+        return false
     }
 }
 

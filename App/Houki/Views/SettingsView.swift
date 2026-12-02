@@ -19,6 +19,8 @@ struct GeneralSettings: View {
     var body: some View {
         Form {
             Section {
+                Label("Houki runs in the menu bar. If you can't see the broom icon, the menu bar may be full; open Houki again to bring back this window.", systemImage: "menubar.rectangle")
+                    .foregroundStyle(.secondary)
                 Toggle("Launch at login", isOn: $launchAtLogin)
                     .onChange(of: launchAtLogin) { _, value in
                         if model.launchAtLogin != value { model.launchAtLogin = value }

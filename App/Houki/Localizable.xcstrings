@@ -3,6 +3,12 @@
   "strings": {
     "%@ free of %@": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%2$@ 中 %1$@ 空き"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -13,6 +19,12 @@
     },
     "%@ runtime": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ランタイム %@"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -26,6 +38,12 @@
     },
     "%@ → clean %@": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ → %@ を整理"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -36,6 +54,12 @@
     },
     "%lld failed": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 件失敗"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -46,6 +70,12 @@
     },
     "%lld items": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 件"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -56,6 +86,12 @@
     },
     "%lld merged worktrees (%@)": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "マージ済みワークツリー %lld 件（%@）"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -66,6 +102,12 @@
     },
     "%lld need review (uncommitted changes)": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 件は確認が必要（未コミットの変更）"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -76,6 +118,12 @@
     },
     "%lld old simulators": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "古いシミュレータ %lld 台"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -86,6 +134,12 @@
     },
     "%lld skipped": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 件スキップ"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -99,6 +153,12 @@
     },
     "Action": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "操作"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -109,6 +169,12 @@
     },
     "Add": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "追加"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -119,6 +185,12 @@
     },
     "Add Folder…": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "フォルダを追加…"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -129,6 +201,12 @@
     },
     "Add Simulator": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "シミュレータを追加"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -139,6 +217,12 @@
     },
     "Auto": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自動"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -149,6 +233,12 @@
     },
     "Base branches": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ベースブランチ"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -159,6 +249,12 @@
     },
     "Check now": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "今すぐ確認"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -169,6 +265,12 @@
     },
     "Checked %@ ago": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 前に確認"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -179,6 +281,12 @@
     },
     "Choose folders that contain your git repositories.": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "git リポジトリが入っているフォルダを選んでください。"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -189,6 +297,12 @@
     },
     "Choose your project folders": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "プロジェクトフォルダを選んでください"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -199,6 +313,12 @@
     },
     "Clean": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "整理"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -209,6 +329,12 @@
     },
     "Cleaned %lld items, freed %@": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 件を整理、%@ を確保"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -219,6 +345,12 @@
     },
     "Config file": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "設定ファイル"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -229,6 +361,12 @@
     },
     "Confirm": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "確認後"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -239,6 +377,12 @@
     },
     "Critical below %lld GB free": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "空き容量が %lld GB 未満で危険"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -249,6 +393,12 @@
     },
     "Disk": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ディスク"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -259,6 +409,12 @@
     },
     "Disk almost full": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ディスクがほぼいっぱいです"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -269,6 +425,12 @@
     },
     "Disk almost full: %@ free": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ディスクがほぼいっぱいです：空き %@"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -279,6 +441,12 @@
     },
     "Do Not Delete": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "削除しない項目"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -289,6 +457,12 @@
     },
     "Enabled": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "オン"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -299,6 +473,12 @@
     },
     "Existing simulators to keep instead of creating new ones": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "新しく作らずに残す既存のシミュレータ"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -309,6 +489,12 @@
     },
     "Failed: %@": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "失敗：%@"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -319,6 +505,12 @@
     },
     "Folders never removed": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "削除しないフォルダ"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -329,6 +521,12 @@
     },
     "Freed": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "確保"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -339,6 +537,12 @@
     },
     "General": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "一般"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -349,6 +553,12 @@
     },
     "Grew most in the last 24 hours": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "直近 24 時間で最も増えた場所"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -359,6 +569,12 @@
     },
     "Hide": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "閉じる"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -372,6 +588,12 @@
     },
     "Houki History": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Houki 履歴"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -382,6 +604,12 @@
     },
     "Houki Settings": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Houki 設定"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -392,6 +620,12 @@
     },
     "Houki looks for git worktrees in the folders you choose. Nothing is removed until you change a module's mode.": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Houki は選んだフォルダ内の git ワークツリーを探します。モジュールのモードを変えるまで何も削除しません。"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -418,6 +652,12 @@
     },
     "Item": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "項目"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -428,6 +668,12 @@
     },
     "Kept (%lld)": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "残す (%lld)"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -438,6 +684,12 @@
     },
     "Kept simulator name prefix": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "残すシミュレータ名の接頭辞"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -448,6 +700,12 @@
     },
     "Kept simulators": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "残すシミュレータ"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -456,8 +714,30 @@
         }
       }
     },
+    "Language": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "言語"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "언어"
+          }
+        }
+      }
+    },
     "Launch at login": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ログイン時に起動"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -468,6 +748,12 @@
     },
     "Low disk space": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ディスクの空き容量が不足"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -478,6 +764,12 @@
     },
     "Low disk space: %@ free": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ディスクの空き容量が不足：空き %@"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -488,6 +780,12 @@
     },
     "Mode": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "モード"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -498,6 +796,12 @@
     },
     "Module": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "モジュール"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -508,6 +812,12 @@
     },
     "Modules": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "モジュール"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -518,6 +828,12 @@
     },
     "No folders yet. Worktrees are found in git repositories inside these folders (up to two levels deep).": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "まだフォルダがありません。これらのフォルダ内（2 階層まで）の git リポジトリからワークツリーを探します。"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -528,6 +844,12 @@
     },
     "No runtime": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ランタイムなし"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -538,6 +860,12 @@
     },
     "Not checked yet.": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "まだ確認していません。"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -548,6 +876,12 @@
     },
     "Nothing cleaned yet.": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "まだ整理した項目はありません。"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -558,6 +892,12 @@
     },
     "Nothing to clean.": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "整理する項目はありません。"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -568,6 +908,12 @@
     },
     "OK": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "完了"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -578,6 +924,12 @@
     },
     "Off": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "オフ"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -588,6 +940,12 @@
     },
     "Only show what would be removed.": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "削除対象を表示するだけです。"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -598,6 +956,12 @@
     },
     "Preview": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "プレビュー"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -608,6 +972,12 @@
     },
     "Preview mode: change the mode in Settings to allow cleaning.": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "プレビューモードです。整理するには設定でモードを変更してください。"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -618,6 +988,12 @@
     },
     "Preview mode: nothing is removed. Change the mode in Settings to clean.": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "プレビューモード：何も削除しません。整理するには設定でモードを変更してください。"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -628,6 +1004,12 @@
     },
     "Project folders": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "プロジェクトフォルダ"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -638,6 +1020,12 @@
     },
     "Quit Houki": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Houki を終了"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -648,6 +1036,12 @@
     },
     "Ready": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "準備完了"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -658,6 +1052,12 @@
     },
     "Ready to clean %@": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "整理待ち：%@"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -668,6 +1068,12 @@
     },
     "Recent activity": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最近の履歴"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -678,6 +1084,12 @@
     },
     "Related simulator: %@": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "関連シミュレータ：%@"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -688,6 +1100,12 @@
     },
     "Remove": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "削除"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -698,6 +1116,12 @@
     },
     "Remove after %lld days without changes": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "変更がないまま %lld 日経ったら削除"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -708,6 +1132,12 @@
     },
     "Remove automatically on each check.": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "確認のたびに自動で削除します。"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -718,6 +1148,12 @@
     },
     "Remove older runtimes": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "古いランタイムを削除"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -728,6 +1164,12 @@
     },
     "Remove temporary simulators after %lld days unused": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "一時シミュレータを %lld 日使わなければ削除"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -738,6 +1180,12 @@
     },
     "Remove unavailable simulators": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "使用できないシミュレータを削除"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -748,6 +1196,12 @@
     },
     "Remove when you press Clean.": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "整理ボタンを押すと削除します。"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -756,8 +1210,46 @@
         }
       }
     },
+    "Restart Houki to use the new language.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "新しい言語を使うには Houki を再起動してください。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "새 언어를 적용하려면 Houki를 다시 시작하세요."
+          }
+        }
+      }
+    },
+    "Restart Now": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "今すぐ再起動"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "지금 다시 시작"
+          }
+        }
+      }
+    },
     "Result": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "結果"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -768,6 +1260,12 @@
     },
     "Runtimes never removed": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "削除しないランタイム"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -778,6 +1276,12 @@
     },
     "Settings…": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "設定…"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -788,6 +1292,12 @@
     },
     "Show All": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "すべて表示"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -798,6 +1308,12 @@
     },
     "Show in Finder": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Finder で表示"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -808,6 +1324,12 @@
     },
     "Simulators": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "シミュレータ"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -818,6 +1340,12 @@
     },
     "Simulators never removed": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "削除しないシミュレータ"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -828,6 +1356,12 @@
     },
     "Skipped: %@": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "スキップ：%@"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -836,8 +1370,30 @@
         }
       }
     },
+    "System": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "システム"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "시스템"
+          }
+        }
+      }
+    },
     "Time": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "時刻"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -848,6 +1404,12 @@
     },
     "Turned off in Settings.": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "設定でオフになっています。"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -858,6 +1420,12 @@
     },
     "Uncommitted worktrees are only shown for review and are never removed.": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未コミットの変更があるワークツリーは確認用に表示するだけで、削除しません。"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -868,6 +1436,12 @@
     },
     "Use Existing Simulator": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "既存のシミュレータを使う"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -878,6 +1452,12 @@
     },
     "Warn below %lld GB free": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "空き容量が %lld GB 未満で警告"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -888,6 +1468,12 @@
     },
     "Will be created": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "作成予定"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -898,6 +1484,12 @@
     },
     "Worktrees": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ワークツリー"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -908,6 +1500,12 @@
     },
     "e.g. iOS 27.2": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "例：iOS 27.2"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -918,6 +1516,12 @@
     },
     "unavailable simulators": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "使用できないシミュレータ"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
@@ -928,6 +1532,12 @@
     },
     "· %lld items · %@": {
       "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "· %lld 件 · %@"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",

@@ -15,6 +15,8 @@ struct SettingsView: View {
 struct GeneralSettings: View {
     @Environment(AppModel.self) private var model
     @State private var launchAtLogin = false
+    @State private var language = AppLanguage.current
+    @State private var languageChanged = false
 
     var body: some View {
         Form {
@@ -25,6 +27,29 @@ struct GeneralSettings: View {
                     .onChange(of: launchAtLogin) { _, value in
                         if model.launchAtLogin != value { model.launchAtLogin = value }
                     }
+            }
+            Section {
+                Picker("Language", selection: $language) {
+                    ForEach(AppLanguage.allCases) { option in
+                        if let name = option.nativeName {
+                            Text(verbatim: name).tag(option)
+                        } else {
+                            Text("System").tag(option)
+                        }
+                    }
+                }
+                .onChange(of: language) { _, value in
+                    AppLanguage.apply(value)
+                    languageChanged = true
+                }
+                if languageChanged {
+                    HStack {
+                        Text("Restart Houki to use the new language.")
+                            .foregroundStyle(.secondary)
+                        Spacer()
+                        Button("Restart Now") { AppLanguage.relaunch() }
+                    }
+                }
             }
             Section {
                 if model.config.projectRoots.isEmpty {

@@ -148,9 +148,6 @@
         }
       }
     },
-    "+%@": {
-      "shouldTranslate": false
-    },
     "Action": {
       "localizations": {
         "ja": {
@@ -547,22 +544,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "일반"
-          }
-        }
-      }
-    },
-    "Grew most in the last 24 hours": {
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "直近 24 時間で最も増えた場所"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "최근 24시간 동안 가장 많이 늘어난 곳"
           }
         }
       }

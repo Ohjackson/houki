@@ -20,7 +20,7 @@ Every cleanup rule is a **module**. Every module goes through the same four stag
 | --- | --- | --- |
 | Simulators | `simulators` | Keeps one iPhone, iPad and Apple Watch on the newest runtimes; removes old keepers, stale temporary simulators, unavailable simulators and old runtimes |
 | Worktrees | `worktrees` | Removes linked git worktrees that are merged, clean, unused and idle. Branches are kept |
-| Disk | `disk` | Warns when free space runs low and shows which folders grew the most. Never removes anything |
+| Disk | `disk` | Warns when free space runs low. Never removes anything |
 
 Every module starts in **preview** mode: Houki only shows its plan until you change the mode.
 
@@ -104,7 +104,7 @@ houki config show | mode <module> <preview|confirm|auto> | add-root <path> | rem
 
 - Reads the free space of the data volume (`volumeAvailableCapacityForImportantUsage`).
 - Below `warnBytes` (default 100 GB) is a warning, below `criticalBytes` (default 30 GB) is critical. A notification is sent only when the state gets worse.
-- Once a day it records folder sizes to `sizes.jsonl` (by default the folders directly inside your home folder and inside each project folder) and shows the five that grew the most in the last 24 hours.
+- `houki scan --sizes` records folder sizes to `sizes.jsonl` (by default the folders directly inside your home folder and inside each project folder). Once two snapshots are at least 12 hours apart, `houki plan` shows the five folders that grew the most. Measuring a whole home folder can take a minute, so the app does not do this in the background.
 - It never removes anything.
 
 ## Safety
@@ -125,7 +125,7 @@ Everything lives in `~/Library/Application Support/Houki/` (override with `HOUKI
 | --- | --- |
 | `config.json` | Settings (created with defaults on first run) |
 | `history.jsonl` | One line per executed action: `time`, `module`, `item`, `action`, `bytes`, `result`, `message` |
-| `sizes.jsonl` | Daily folder-size snapshots |
+| `sizes.jsonl` | Folder-size snapshots taken with `houki scan --sizes` |
 
 ### `config.json`
 

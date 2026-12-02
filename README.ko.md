@@ -20,7 +20,7 @@
 | --- | --- | --- |
 | 시뮬레이터 | `simulators` | iPhone·iPad·Apple Watch를 최신 런타임에 1대씩 남기고, 예전 기기·오래된 임시 시뮬레이터·쓸 수 없는 시뮬레이터·예전 런타임을 지웁니다 |
 | 작업 폴더 | `worktrees` | 병합됐고, 깨끗하고, 쓰는 프로세스가 없고, 한동안 손대지 않은 git 작업 폴더를 지웁니다. 브랜치는 남깁니다 |
-| 디스크 | `disk` | 여유 공간이 부족하면 알리고, 가장 많이 늘어난 폴더를 보여 줍니다. 아무것도 지우지 않습니다 |
+| 디스크 | `disk` | 여유 공간이 부족하면 알립니다. 아무것도 지우지 않습니다 |
 
 처음에는 모든 모듈이 **preview(미리보기)** 모드입니다. 모드를 바꾸기 전에는 계획만 보여 줍니다.
 
@@ -104,7 +104,7 @@ houki config show | mode <module> <preview|confirm|auto> | add-root <path> | rem
 
 - 데이터 볼륨의 여유 공간(`volumeAvailableCapacityForImportantUsage`)을 읽습니다.
 - `warnBytes`(기본 100GB) 미만이면 경고, `criticalBytes`(기본 30GB) 미만이면 위험입니다. 상태가 나빠질 때만 알림을 보냅니다.
-- 하루 한 번 폴더 크기를 `sizes.jsonl`에 기록하고(기본: 홈 폴더 바로 아래와 각 프로젝트 폴더 바로 아래), 최근 24시간 동안 가장 많이 늘어난 곳 5개를 보여 줍니다.
+- `houki scan --sizes`로 폴더 크기를 `sizes.jsonl`에 기록합니다(기본: 홈 폴더 바로 아래와 각 프로젝트 폴더 바로 아래). 12시간 이상 떨어진 기록이 두 개 생기면 `houki plan`이 가장 많이 늘어난 곳 5개를 보여 줍니다. 홈 폴더 전체를 재는 데 1분 가까이 걸려서 앱은 백그라운드에서 하지 않습니다.
 - 아무것도 지우지 않습니다.
 
 ## 안전장치
@@ -125,7 +125,7 @@ houki config show | mode <module> <preview|confirm|auto> | add-root <path> | rem
 | --- | --- |
 | `config.json` | 설정 (처음 실행할 때 기본값으로 생성) |
 | `history.jsonl` | 실행한 동작 하나당 한 줄: `time`, `module`, `item`, `action`, `bytes`, `result`, `message` |
-| `sizes.jsonl` | 하루 한 번 기록하는 폴더 크기 |
+| `sizes.jsonl` | `houki scan --sizes`로 기록한 폴더 크기 |
 
 ### `config.json`
 

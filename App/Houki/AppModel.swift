@@ -24,7 +24,6 @@ final class AppModel {
 
     @ObservationIgnored private var hourlyTimer: Timer?
     @ObservationIgnored private var pendingRefresh: Task<Void, Never>?
-    @ObservationIgnored private var sizeSnapshotRunning = false
 
     /// Full checks (simulators, worktrees, disk) run at launch, once a day and when the popover opens.
     /// Only the cheap disk check runs every hour, so a nearly full disk is still caught quickly.
@@ -89,7 +88,6 @@ final class AppModel {
         await runAutomaticCleanups()
         notifyAboutPlans()
         reloadHistory()
-        takeSizeSnapshotIfDue()
     }
 
     func scheduleRefresh() {
@@ -106,19 +104,6 @@ final class AppModel {
         let task = Task.detached(priority: .utility) { try houki.plan(module: module).first }
         if let plan = try? await task.value {
             plans[module] = plan
-        }
-    }
-
-    private func takeSizeSnapshotIfDue() {
-        guard !sizeSnapshotRunning, config.modules.disk.enabled else { return }
-        sizeSnapshotRunning = true
-        let houki = self.houki
-        Task {
-            let plan = try? await Task.detached(priority: .background) {
-                try houki.plan(module: ModuleID.disk, options: RunOptions(allowSizeSnapshot: true)).first
-            }.value
-            if let plan { plans[ModuleID.disk] = plan }
-            sizeSnapshotRunning = false
         }
     }
 

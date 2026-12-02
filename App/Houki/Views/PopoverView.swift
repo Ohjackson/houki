@@ -105,19 +105,6 @@ struct DiskSection: View {
                         .font(.caption.bold())
                         .foregroundStyle(color(disk.level))
                 }
-                if !disk.topGrowth.isEmpty {
-                    Text("Grew most in the last 24 hours").font(.caption).foregroundStyle(.secondary)
-                    ForEach(disk.topGrowth, id: \.path) { growth in
-                        HStack {
-                            Text(LocalFileSystem().abbreviate(growth.path))
-                                .lineLimit(1)
-                                .truncationMode(.middle)
-                            Spacer()
-                            Text("+\(ByteFormat.string(growth.growth))").monospacedDigit()
-                        }
-                        .font(.caption)
-                    }
-                }
             }
             .cardStyle()
         }
